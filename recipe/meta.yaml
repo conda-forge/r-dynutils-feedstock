@@ -3,7 +3,7 @@
 
 package:
   name: r-dynutils
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 9bc22b67eeeb9bc2e4e1041d6e8acc253e0f17f82813e998d18f9d6b3c5fee18
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
